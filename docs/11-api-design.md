@@ -1,0 +1,28 @@
+﻿# API design
+
+## Overview
+
+This document describes the api design area of the AgriNexus Intelligent Agriculture Platform.
+
+## Purpose
+
+Propose REST resource conventions, request validation, response formats, error handling, and versioning for a future backend.
+
+## Main considerations
+
+- Keep workflows understandable and consistent.
+- Validate user input before processing changes.
+- Provide clear feedback for successful and unsuccessful operations.
+- Consider usability on desktop and mobile devices.
+- Protect operational data and preserve data integrity.
+
+## Current project status
+
+AgriNexus currently provides a frontend prototype. Features requiring external services, a backend, real sensors, or live data providers must be integrated and tested before being treated as production capabilities.
+
+## Future improvements
+
+- Integrate a secure backend service.
+- Add automated validation and testing.
+- Connect real agricultural data providers where appropriate.
+- Improve reliability, accessibility, and operational monitoring.
